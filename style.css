@@ -1,0 +1,69 @@
+body{
+    font-family: Arial;
+  background: radial-gradient(ellipse, #9ad7ff, #6f9385);
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+
+  font-family: "Montenegrin Gothic One", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.board{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+}
+
+.list{
+    background: linear-gradient(135deg, #c8cde0, #7c8fa5);
+    width:300px;
+    padding:15px;
+    border-radius:8px;
+
+     font-family: "Dancing Script", cursive;
+     font-optical-sizing: auto;
+     font-weight: weight;
+     font-style: normal;
+}
+
+.cards{
+    min-height:150px;
+
+}
+
+.card{
+    background:#e3e3e3;
+    padding:10px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+.card button{
+    margin-top:5px;
+    margin-right:5px;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin-top:10px;
+    box-sizing:border-box;
+    border-radius:10px;
+}
+
+.list>button{
+    width:100%;
+    margin-top:8px;
+    padding:8px;
+}
+.add{
+    background-color: #8cb6c5;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

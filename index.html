@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Trello</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montenegrin+Gothic+One&display=swap" 
+     rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montenegrin+Gothic+One&family=Playwrite+ID:wght@300&display=swap" 
+     rel="stylesheet">
+
+</head>
+<body>
+
+<h1>Trello Board</h1>
+
+<div class="board">
+
+    <div class="list">
+        <h2>To Do</h2>
+
+        <div class="cards" id="todo"></div>
+
+        <input type="text" id="todoInput" placeholder="New task">
+        <button class="add" onclick="addCard('todo')">Add</button>
+    </div>
+
+    <div class="list">
+        <h2>Doing</h2>
+
+        <div class="cards" id="doing"></div>
+
+        <input type="text" id="doingInput" placeholder="New task">
+        <button class="add" onclick="addCard('doing')">Add</button>
+    </div>
+
+    <div class="list">
+        <h2>Done</h2>
+
+        <div class="cards" id="done"></div>
+
+        <input type="text" id="doneInput" placeholder="New task">
+        <button class="add" onclick="addCard('done')">Add</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
